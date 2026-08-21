@@ -12,8 +12,8 @@ name: '🔒 AI PR Review — Security'
 # Reassess if a step is ever added that runs anything out of the checkout.
 #
 # It is what lets fork PRs be reviewed at all. A fork `pull_request` gets no
-# secrets, a read-only token and no OIDC token, so Workload Identity auth and
-# comment posting cannot work there — and ~90% of contributions are forks.
+# secrets and a read-only token, so AI Studio auth and comment posting cannot
+# work there — and ~90% of contributions are forks.
 #
 # The directive has to sit ON this line, not above it: zizmor only honours an
 # ignore comment that falls inside the span the finding covers, and this
@@ -172,3 +172,4 @@ jobs:
     secrets:
       APP_PRIVATE_KEY: '${{ secrets.APP_PRIVATE_KEY }}'
       GITHUB_TOKEN_SECRET: '${{ secrets.GITHUB_TOKEN }}'
+      GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}'
